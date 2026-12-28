@@ -64,7 +64,8 @@ The agent uses only the access you have. It signs in to nothing itself: sign-ins
 ```
 AGENT-INSTRUCTIONS.md   what an agent reads first: the vault's format and hard rules
 guidance/               the conventions (sources, citing, parents, confidence), the research
-                        method, the writing guidance and the guards
+                        method, testing a parent link, searching, record guides by region,
+                        the writing guidance and the guards
 vault-templates/        person, source, context and hypothesis notes
 vault-skeleton/         an empty vault
 examples/demo-vault/    an invented family, filled in

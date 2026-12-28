@@ -8,12 +8,13 @@ silently breaks rendering and filters, then spreads by imitation):
   type                 person | redirect                        (required)
   life_status          living | deceased | unknown              (required)
   research_confidence       confirmed | probable | uncertain         (required)
-  edge_mother        unassessed | open | stalled | brick_wall | disputed | probable | confirmed
+  edge_mother        unassessed | open | stalled | brick_wall | disputed | probable |
+                     almost_confirmed | confirmed          (required)
   edge_father        (same menu as edge_mother)             (required)
 
 edge_mother/edge_father track the parent edge across its whole life: the
 unknown-phase values (open|stalled|brick_wall) mean the parent is unidentified,
-the attached-phase values (disputed|probable|confirmed) mean a specific parent is
+the attached-phase values (disputed|probable|almost_confirmed|confirmed) mean a specific parent is
 linked with rising confidence, and unassessed is the not-yet-evaluated default.
 See `vault-templates/person.md`. The link<->status consistency invariant
 (attached value <=> a real identified parent link) is checked by
@@ -45,7 +46,8 @@ from _vault import read_md, scalar, split_frontmatter
 # 18th-century ancestors are exactly that case).
 MAX_PLAUSIBLE_AGE = 105
 
-_PARENT_MENU = {"unassessed", "open", "stalled", "brick_wall", "disputed", "probable", "confirmed"}
+_PARENT_MENU = {"unassessed", "open", "stalled", "brick_wall", "disputed", "probable",
+                "almost_confirmed", "confirmed"}
 MENUS = {
     "type": {"person", "redirect"},
     "life_status": {"living", "deceased", "unknown"},

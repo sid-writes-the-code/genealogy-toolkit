@@ -58,6 +58,7 @@
   --st-orange: #a0501e;
   --st-yellow: #84620e;
   --st-green:  #3d7550;
+  --st-teal:   #00776d;
   /* Obsidian callouts (> [!note] etc.): per-type accent bar / tint / title color */
   --callout-note-bar:        #33598f;
   --callout-note-bg:         rgba(51,89,143,0.06);
@@ -509,6 +510,7 @@ summary:hover > .lens-row-btn, .lens-row-btn:focus-visible, .lens-row-btn.active
 .edge-open       { --edge-color: var(--st-blue); }
 .edge-disputed   { --edge-color: var(--st-orange); }
 .edge-probable   { --edge-color: var(--st-yellow); }
+.edge-almost_confirmed { --edge-color: var(--st-teal); }
 .edge-confirmed  { --edge-color: var(--st-green); }
 
 /* THE elbow. One shape for the whole parent-edge family, at one size, so the tree
@@ -3572,6 +3574,7 @@ li.panel-selected { background: var(--highlight); }
   --st-orange: #e4a26c;
   --st-yellow: #d9bb62;
   --st-green:  #8fc59e;
+  --st-teal:   #3fc9b5;
   /* callouts (lightened for dark) */
   --callout-note-bar:        #94b2e3;
   --callout-note-bg:         rgba(148,178,227,0.08);

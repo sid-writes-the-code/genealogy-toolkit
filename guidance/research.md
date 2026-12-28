@@ -55,6 +55,7 @@ Attaching a parent is the highest-stakes edit in the vault: every generation abo
 - **Link on derivatives only once the originals they point to have come up empty or are out of reach** (a site that refuses automated access). Then the edge is `probable`, and Evidence names the record that would decide it.
 - **When derivatives are split, or may share one origin, don't link.** Park the case in the child's Open Questions.
 - **A contested link that stands is `disputed`,** and stays work for extend until it is confirmed, made probable, replaced or taken off, or its case is argued in an open Hypotheses note naming the record that would decide it.
+- **Test a link before building on it.** How, and what to write down, is in `guidance/testing-links.md`.
 - **A lead is not a link.** No person files for unproven candidates; log the candidate family in the child's Evidence, or a Hypotheses note once substantially worked.
 
 ## Creating people
@@ -76,6 +77,7 @@ Attaching a parent is the highest-stakes edit in the vault: every generation abo
 - **A negative covers only what was searched.** Before logging an absence, run a control search for a name or place you know the index holds in that place and years; if it finds nothing, the index doesn't cover them and the null says nothing. A session that lost its sign-in, a preview of part of a volume, or a search that didn't finish is not a negative either.
 - **Before logging a surname negative, retry with wildcards,** first letter included where the site allows it, and spell the variants out by hand where it doesn't. Spelling varied, and an index inherits the clerk's version. Search a woman under her maiden name as well as her married one.
 - **Cross-person work:** if you know the answer, write it now, wherever it lands, reading the whole note you edit. Work that needs research of its own gets a `02_Backlog/` line and a mention in your report.
+- **A failed search is not an empty one.** How to tell them apart, and how machine-read text misleads, is in `guidance/searching.md`.
 - **Prune as you go.** Delete answered questions and superseded speculation; a later finding replaces the negative it answers.
 
 ## Working folders

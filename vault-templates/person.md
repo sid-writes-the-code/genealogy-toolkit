@@ -13,8 +13,8 @@ description: "[Description]"
 attributes: [slug]   # optional
 mother: "[[Mother_Name]]"
 father: "[[Father_Name]]"
-edge_mother: unassessed | open | stalled | brick_wall | disputed | probable | confirmed
-edge_father: unassessed | open | stalled | brick_wall | disputed | probable | confirmed
+edge_mother: unassessed | open | stalled | brick_wall | disputed | probable | almost_confirmed | confirmed
+edge_father: unassessed | open | stalled | brick_wall | disputed | probable | almost_confirmed | confirmed
 research_confidence: confirmed | probable | uncertain
 research_status: unworked | extended | enriched | exhausted | audited | distilled | problem
 distilled_on: YYYY-MM-DD           # set by distill

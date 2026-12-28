@@ -15,6 +15,9 @@ Each rule has one home. Read it before the work:
 | Before you… | Read |
 |---|---|
 | research: seek or weigh evidence, attach a parent, create a person, save a source, log a finding (when unsure, read it) | `guidance/research.md` |
+| attach a parent, raise or lower a rating, or meet a namesake | `guidance/testing-links.md` |
+| search an index, a scan or machine-read text, or use a site the user has signed in to | `guidance/searching.md` |
+| read German church books, South Indian records, or American records before 1900 | that page in `guidance/records/` |
 | create a note | its template in `vault-templates/`: the shape only |
 | write or edit any person page, source note or topic note | `guidance/conventions.md` |
 | write anything a reader sees | `guidance/writing.md` |

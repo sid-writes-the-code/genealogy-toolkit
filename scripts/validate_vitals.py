@@ -170,7 +170,7 @@ UNSOURCED_MAX = 60
 # section that should own the material outright.
 CROSS_REF = re.compile(r"\(\s*see\s+[A-Z]")
 # A parent cell's own word for how good the link is, which the edge badge already says.
-BADGE_WORDS = re.compile(r"(?i)\((?:probable|possible|contested|disputed|confirmed|unproven)\)"
+BADGE_WORDS = re.compile(r"(?i)\((?:almost confirmed|probable|possible|contested|disputed|confirmed|unproven)\)"
                          r"|\b(?:probably|possibly)\b")
 
 
