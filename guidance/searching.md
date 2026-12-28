@@ -5,6 +5,7 @@ What goes wrong with indexes, scans and machine-read text, and how to use a site
 ## Before you call it empty
 
 - **An error is not a zero.** A timeout, a 502, a "please wait" page or an answer with no total means that the search did not run. A true zero says zero. Some sites keep a failed answer for a while, so change the query slightly and retry.
+  - **Worked example: the Internet Archive's full-text search.** It often fails with nothing to see on the screen, and a script that counts the hits then records 0. That has put false "nothing found" lines in a log, all of which had to be searched again. Count a zero only when the answer says `"succeeded": true` in its `response.header` and gives a `total` of 0, and only after a control search for a phrase you know is there has worked. If it keeps failing, ask for 5 results a page. Search each spelling on its own: several joined by `OR` in brackets can return a false zero.
 - **A script's "success" is not a find.** Tools can report success on an empty result. Look at what came back.
 - **Check that you are still signed in** before every batch. Many sites go on answering after a session ends, with fewer results.
 - **Check that the filter held.** Place and date filters can reset without a word. Read them on the results page.
