@@ -56,7 +56,7 @@ Attaching a parent is the highest-stakes edit in the vault: every generation abo
 - **When derivatives are split, or may share one origin, don't link.** Park the case in the child's Open Questions.
 - **A contested link that stands is `disputed`,** and stays work for extend until it is confirmed, made probable, replaced or taken off, or its case is argued in an open Hypotheses note naming the record that would decide it.
 - **Test a link before building on it.** How, and what to write down, is in `guidance/testing-links.md`.
-- **Go sideways before giving up on a weak link.** Trace the brothers, sisters and spouses, and see whether any of them is proved to the parent (Going sideways in `guidance/testing-links.md`). An edge is not `stalled` or `brick_wall` until this has been tried.
+- **Go round a weak link before giving up on it.** Trace the brothers, sisters and spouses first and see whether any of them is proved to the parent, then try the other ways in `guidance/weak-links.md`. An edge is not `stalled` or `brick_wall` until the ones that fit have been tried.
 - **A lead is not a link.** No person files for unproven candidates; log the candidate family in the child's Evidence, or a Hypotheses note once substantially worked.
 
 ## Creating people

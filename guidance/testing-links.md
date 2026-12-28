@@ -1,6 +1,6 @@
 # Testing a Parent Link
 
-How to try to break a parent link before the generations above it are built on it. What each rating means is in `guidance/conventions.md` (Fields); when to attach a parent at all is in `guidance/research.md` (Extending a line). Every example here is invented.
+How to try to break a parent link before the generations above it are built on it. What each rating means is in `guidance/conventions.md` (Fields); when to attach a parent at all is in `guidance/research.md` (Extending a line); how to strengthen a link the person's own records can't prove is in `guidance/weak-links.md`. Every example here is invented.
 
 ## Write the link down
 
@@ -21,26 +21,8 @@ Someone who has only the vault should be able to rebuild the link and judge it. 
 4. **Count each fact once.** Two men living side by side is one fact, whether a tax roll, a census or a deed shows it. Three books drawing on one card file are one witness.
 5. **Do the arithmetic.** Age at each child's birth, for both parents; the marriage before the first child; a death before or after each later record. One census age is weak evidence against a link: check the same person in the censuses either side before inferring a second wife or a second man.
 6. **Check that she is the mother.** A wife in a later household may be a stepmother. Compare her marriage with the child's birth, and look for a record that says "stepmother" or gives the number of her own children.
-7. **Go sideways.** When the direct ancestor's own records run out, a brother's or sister's may name the parents (Going sideways, below).
+7. **Go sideways.** When the direct ancestor's own records run out, a brother's or sister's may name the parents. That and the other ways round a weak link are in `guidance/weak-links.md`.
 8. **Use the people around them.** The bondsman, godparents, witnesses, executor, and owners of adjoining land were often kin. They point to a family; they do not state a parent.
-
-## Going sideways
-
-A weak link to a parent can often be proved through a brother, a sister or a spouse. Try it on every link that stays `probable` once the person's own records are used up.
-
-1. **List the likely siblings.** Take them from households of the right age and place, wills and estate divisions, heirs' deeds, obituaries ("survived by a brother in Ohio"), godparents and marriage witnesses, shared graves, and neighbors of the same surname. Include sisters under their married names.
-2. **List the spouses,** the sibling's and the person's own, with every marriage. A spouse's obituary, pension or estate may name the in-laws, and two families often married into each other more than once.
-3. **See whether each sibling is traced to the parent.** Look for the record that says so: a baptism, a death certificate, a will, a marriage entry, a Bible page. A tree that shows the sibling under that parent is only a lead to that record.
-4. **Prove the other half.** The sibling's record names the sibling's parent. It says nothing about your person until a record shows that the two were brother or sister.
-
-Both halves are needed. Peter Example's death certificate names his father as Josiah, and Anna's obituary calls Peter her brother: together they trace Anna to Josiah. If Peter is only a neighbor with the same surname, the link has not moved.
-
-- **Check which parent they share.** Half-siblings share only one, and "brother" may mean a stepbrother or a brother-in-law. A sibling's record that names the mother proves her for your person only if they were full siblings.
-- **Count the informants.** Three siblings' records are three witnesses only if different people supplied the names.
-- **A sibling can also break the link.** One whose records name other parents, or a will that lists every child and leaves your person out, counts against it.
-- **Log it both ways.** Name the siblings and spouses tried in the person's Evidence, with what each record said, so the next search starts with the ones not yet tried.
-
-Siblings are searched for the direct person's sake. They get no page of their own unless the user asks (Creating people in `guidance/research.md`).
 
 ## Namesakes
 
