@@ -32,16 +32,29 @@ Someone who has only the vault should be able to rebuild the link and judge it. 
 - **One family can have two names.** Aliases, farm names, a stepfather's name and patronymics make one household look like two. Before calling someone a rival, look for a record that uses both names, and search under each.
 - **One man can look like two,** when he moves, changes trade or reverses his given names. A shared godparent, signature or land description can join the halves. Resemblance between two signatures is an impression, not proof.
 
+## Confirmed by several records
+
+A link can be `confirmed` when no single record states it, if all of these hold:
+
+- the records are separate, and made at the time by people in a position to know;
+- each proves a piece of the link, and the pieces join with no guess in between;
+- a search for rivals with the same name, its scope written down, found none who fits.
+
+For example: a baptism calls Josiah Example the grandfather of the child and father-in-law of Peter Sample, and Peter's one marriage record names his wife as Anna Example. Together they prove that Anna was Josiah's daughter.
+
+What does not reach `confirmed`, however much of it there is: a later family account, a typed copy of a Bible nobody has seen, or people of the same names turning up in the same places.
+
+Evidence lists the pieces in order, with the record behind each, so a reader can see that none is missing.
+
 ## Almost confirmed
 
-`almost_confirmed` exists so that `confirmed` never has to be stretched. All of these must hold:
+`almost_confirmed` exists so that `confirmed` never has to be stretched. Everything points one way, and a search for rivals found none who fits, but one piece is still inferred or comes only from a later account. An exact birth date and both given names matching, where no record names the parents or the birthplace, is such a case.
 
-- several independent records agree on particulars that would hardly fit anyone else, such as an exact birth date with both given names;
-- a search for a rival, with its scope written down, found none;
-- nothing contradicts the link;
-- one step is still inferred, because no record states it.
+- **It is the user's to give.** An agent recommends it, with the case in Evidence, and leaves the link as it was until the user says yes.
+- **It is never counted or described as confirmed,** in a total or in prose, and the page says which piece is missing.
+- **It moves when the evidence does.** A record that supplies the missing piece makes it `confirmed`. A record that gives another parent or birthplace takes it down at once.
 
-**It is the user's to give.** An agent may recommend it, with the case in Evidence, and leaves the link `probable` until the user says yes. A yes covers that one link. It is never counted or described as confirmed, in a total or in prose, and the page always says which step is inferred. If a record later gives another parent or birthplace, the link drops at once. If a record states the link, it becomes `confirmed`.
+With a real gap, or a rival who could fit, the link is `probable`.
 
 ## The line above a link
 

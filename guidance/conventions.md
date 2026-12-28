@@ -18,9 +18,9 @@ A page lives at `People/<branch>/<surname>/<Name>.md`: the folder is its `surnam
 - **`description:`** says what the person did, where and when, at a length that fits what is known: a sentence for a major figure, a few words for a minor one ("Farmer's wife at Skarnes in Odalen"), "—" when nothing is. Describe the person, not their place in the tree: "Wife of John Example" repeats the page.
 - **`attributes:`** are badges from the site config's tags, added only for a fact the page already sources. None missing, none unearned.
 - **`father:` and `mother:`** link the parents, and each edge says how good the link is:
-  - `confirmed`: an uncontradicted original record states it (a baptism naming the parents, a census giving the relationship).
-  - `almost_confirmed`: several independent records agree on particulars that would hardly fit anyone else, and a search for a rival found none, but one step is still inferred. Only the user gives it, one link at a time, and it never counts as confirmed (Almost confirmed in `guidance/testing-links.md`).
-  - `probable`: nothing contradicts it, but no original states it: an original only implies it (a child in a household whose relationships aren't given), or independent derivatives agree.
+  - `confirmed`: an uncontradicted original record states it (a baptism naming the parents, a census giving the relationship), or separate records from the time each prove a piece of it, with no guess in between. Either way, rivals with the same name have been looked for.
+  - `almost_confirmed`: everything points one way and no rival fits, but one piece is still inferred, or comes only from a later account. The user gives it, and it never counts as confirmed (Almost confirmed in `guidance/testing-links.md`).
+  - `probable`: the evidence is good, but a real gap or a possible rival remains: an original only implies the link (a child in a household whose relationships aren't given), or only independent derivatives agree.
   - `disputed`: the link is contested; the case is in Evidence or a Hypotheses note, and research keeps working it until the link is confirmed, made probable, replaced or taken off, or the record that would decide it is named.
   - Anything weaker is not a link. The field stays empty and the edge says why: `open` (leads exist), `stalled` (no way forward now) or `brick_wall` (a documented hard stop). `unassessed` means nobody has looked.
   - Online trees are leads, never the basis of a link. An encyclopedia or wiki article is not a tree: weigh it as a derivative, and follow it to its sources.
