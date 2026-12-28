@@ -817,11 +817,12 @@ _TIER_KEY = {
 # (a specific parent is linked). The palette is deliberately NON-linear (see the
 # design doc): cool = still searching, warm-good = solid, warm-bad = trouble.
 _EDGE_UNKNOWN = frozenset({"open", "stalled", "brick_wall", "unassessed"})
-_EDGE_VALUES = ("unassessed", "brick_wall", "stalled", "open", "disputed", "probable", "confirmed")
+_EDGE_VALUES = ("unassessed", "brick_wall", "stalled", "open", "disputed", "probable",
+                "almost_confirmed", "confirmed")
 _EDGE_LABEL = {
     "unassessed": "unassessed", "brick_wall": "brick wall", "stalled": "stalled",
     "open": "open lead", "disputed": "disputed", "probable": "probable",
-    "confirmed": "confirmed",
+    "almost_confirmed": "almost confirmed", "confirmed": "confirmed",
 }
 
 def _edge_norm(status: str | None) -> str:

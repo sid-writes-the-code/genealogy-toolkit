@@ -15,7 +15,7 @@ Errors (exit 1):
     drops the parent everywhere — this guard turns that into an error naming
     the intended file.
   - PARENT-STATUS consistency: an attached-phase
-    edge_mother/edge_father (confirmed|probable|disputed) requires a real
+    edge_mother/edge_father (confirmed|almost_confirmed|probable|disputed) requires a real
     identified parent link, and an unknown-phase value (open|stalled|brick_wall)
     requires NO real link. A "real link" is a parent wikilink to an IDENTIFIED
     person — not an anonymous "Unknown ... of ..." placeholder (name begins
@@ -139,7 +139,7 @@ def main():
             return True
         return people.get(target, {}).get("name", "").lower().startswith("unknown ")
 
-    ATTACHED = {"confirmed", "probable", "disputed"}
+    ATTACHED = {"confirmed", "almost_confirmed", "probable", "disputed"}
     UNKNOWN = {"open", "stalled", "brick_wall"}
 
     warnings = []
@@ -167,7 +167,7 @@ def main():
                 errors.append(
                     f"{p['rel']}: {sfield} is {sv!r} (frontier: {key} unidentified) but "
                     f"an identified {key} IS linked — use an attached value "
-                    f"(confirmed|probable|disputed)."
+                    f"(confirmed|almost_confirmed|probable|disputed)."
                 )
         if p["redirect"]:
             continue

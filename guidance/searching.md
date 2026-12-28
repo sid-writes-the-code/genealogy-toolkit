@@ -1,0 +1,56 @@
+# Searching
+
+What goes wrong with indexes, scans and machine-read text, and how to use a site without losing access to it. When to log a negative is in `guidance/research.md` (Logging). What is particular to one site goes in its note in `03_Research_Accounts/`. Record types by region are in `guidance/records/`.
+
+## Before you call it empty
+
+- **An error is not a zero.** A timeout, a 502, a "please wait" page or an answer with no total means that the search did not run. A true zero says zero. Some sites keep a failed answer for a while, so change the query slightly and retry.
+- **A script's "success" is not a find.** Tools can report success on an empty result. Look at what came back.
+- **Check that you are still signed in** before every batch. Many sites go on answering after a session ends, with fewer results.
+- **Check that the filter held.** Place and date filters can reset without a word. Read them on the results page.
+- **Know what the words mean to that search box.** On some sites `AND` is searched as a word and returns nothing. On others the words need only be somewhere in the same newspaper issue. Try a query with a known answer first.
+- **Read the coverage.** Data that stops in December 1944 says nothing about 1945.
+
+## Names
+
+- Search the spelling the clerk may have heard, with wildcards, then the spelling a machine may have read (`rn` for `m`, `E` for `G`).
+- When the name fails, search what stood beside it: a rare given name, the father's name, a village, an exact birth date, a trade, a house number, a neighbor.
+- Printed indexes often file people under a subject as well: an appointment under "Leave" or "Retention in service", an estate under the executor. Read the headings before giving up on the name.
+- When the index fails, turn the pages. To find a place in a long film in rough order, open the middle frame, see which half you need, and halve again.
+
+## Machine-read text
+
+- It finds pages; it does not prove absence. Say in the negative that the text was machine-read, and which pages were poor.
+- Read every hit on the image before it becomes a finding. Names, dates and numbers are where it fails.
+- For very large open files, stream each one, search it and delete it. Keep only the hits, with their page links.
+- Search for a name to learn a unique number (a file, service or certificate number), then search for the number.
+
+## Viewers and pictures
+
+- **Check the page you got.** A viewer can show a different image from the number you typed. Read the year or heading on the page itself before you cite it, and cite the image number as well as the printed page.
+- **Save at a size you can read.** Open the saved picture and read the line in it. A sheet saved as a thumbnail has to be fetched again, perhaps after access has ended.
+- **Keep what makes sense of the entry:** the heading, the year and the column titles, with a crop of the entry beside the full page.
+- **Know what the picture is.** A will in a record book may be a much later copy of the lost original. Say so.
+
+## Sites the user has signed in to
+
+The account is the user's, and losing it costs more than any one record.
+
+- Work by hand, one page at a time. No scripts to scroll, collect or download.
+- One agent to an account at a time. Leave a minute or so between searches on a site that has complained before.
+- Stop at the first warning, block or human check, and tell the user. Never tick the box, and never go round it from another browser.
+- Searching may be free where opening an image spends credits. Know which click costs money.
+- On a paid month or a trial, save the records that matter most first, and note the end date in the site's note. Where downloads are rationed, keep a running list of the pages worth one, and spend them near the end with the user's yes.
+- Free previews may scramble the blurred names on purpose. Use only what is shown in clear.
+
+## Free sources of bulk text
+
+Checked in December 2026. None needs an account.
+
+| Source | Holds | Where |
+|---|---|---|
+| Internet Archive | scanned books, films and gazettes; each item's page list is at `iiif.archive.org/iiif/<item>/manifest.json`, and its text, where it has any, at `archive.org/stream/<item>/<file>_djvu.txt` | archive.org |
+| US National Archives catalog | the whole catalog as line-by-line JSON, one folder to a record group, some with machine-read page text | `nara-national-archives-catalog.s3.amazonaws.com/descriptions/record-groups/` |
+| Revolutionary War pension files | page text, much of it typed by volunteers | Hugging Face, `RevolutionCrossroads/nara_revolutionary_war_pension_files` |
+| US newspapers, 1770 to 1810 | page text from the Library of Congress | Hugging Face, `RevolutionCrossroads/loc_chronicling_america_1770-1810` |
+| US newspapers, 1798 to 1963 | article text from the same collection, rougher | Hugging Face, `dell-research-harvard/AmericanStories` |
