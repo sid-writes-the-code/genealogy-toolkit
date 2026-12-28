@@ -85,6 +85,10 @@ workspace/              links the skills and hooks into a vault; multi-session/ 
 
 This repository doesn't take issues or pull requests. To report a security problem, see [SECURITY.md](SECURITY.md).
 
+## Credits
+
+Some search and evidence rules are adapted from the [ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit) by starl3xx (MIT); `guidance/searching.md` says which.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

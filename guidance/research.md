@@ -75,7 +75,7 @@ Attaching a parent is the highest-stakes edit in the vault: every generation abo
 
 ## Logging
 
-- **A negative covers only what was searched.** Before logging an absence, run a control search for a name or place you know the index holds in that place and years; if it finds nothing, the index doesn't cover them and the null says nothing. A session that lost its sign-in, a preview of part of a volume, or a search that didn't finish is not a negative either.
+- **A negative covers only what was searched.** Before logging an absence, run a control search: with the same filters, retrieve an entry you know the collection holds for that place and years. If the control finds it, log the negative and name the control. If the control fails too, the finding is "not searchable", never "none found", and goes where an unrun search goes. A session that lost its sign-in, a preview of part of a volume, or a search that didn't finish is not a negative either.
 - **Before logging a surname negative, retry with wildcards,** first letter included where the site allows it, and spell the variants out by hand where it doesn't. Spelling varied, and an index inherits the clerk's version. Search a woman under her maiden name as well as her married one.
 - **Cross-person work:** if you know the answer, write it now, wherever it lands, reading the whole note you edit. Work that needs research of its own gets a `02_Backlog/` line and a mention in your report.
 - **A failed search is not an empty one.** How to tell them apart, and how machine-read text misleads, is in `guidance/searching.md`.

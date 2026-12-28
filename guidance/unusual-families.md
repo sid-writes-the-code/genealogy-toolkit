@@ -2,6 +2,16 @@
 
 The cases the person page's ordinary rules (guidance/conventions.md) don't settle: people who exist to hold the tree's structure, wives known only through their husbands, and families with children by more than one partner. `validate_children_storage.py` enforces the Children shapes here; its messages say how to fix a failure.
 
+## Birth, adoptive, step and legal parents
+
+Never fold these into one link.
+
+- **`father:` and `mother:` hold the birth parents.** A step, foster or adoptive parent, or a guardian, is not entered there as if by birth.
+- **Name the others for what they were,** in the Biography and in Evidence, with the record that shows it: "raised by his stepfather, Quinn Example". They get a page only when the user asks.
+- **Read the record's own word with care.** A census "son" may be a stepson, an old will may call a stepson "son-in-law", and a child may carry a stepfather's surname for life.
+- **When the user wants the adoptive line as the tree,** follow it, and say in Identification that the link is by adoption and what is known of the birth parents.
+- **An adoption or a birth outside marriage may not be known to living relatives.** Tell the user before it goes on any page.
+
 ## Structural people
 
 Some people get a file because the tree needs one, not because they were researched: a mother to hold a Children list, a spouse to keep unions straight. They are the only files besides direct ancestors that are created without being asked for.
