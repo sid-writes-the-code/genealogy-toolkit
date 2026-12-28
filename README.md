@@ -64,7 +64,7 @@ The agent uses only the access you have. It signs in to nothing itself: sign-ins
 ```
 AGENT-INSTRUCTIONS.md   what an agent reads first: the vault's format and hard rules
 guidance/               the conventions (sources, citing, parents, confidence), the research
-                        method, testing a parent link, searching, record guides by region,
+                        method, testing and strengthening a parent link, searching, record guides by region,
                         the writing guidance and the guards
 vault-templates/        person, source, context and hypothesis notes
 vault-skeleton/         an empty vault
@@ -84,6 +84,10 @@ workspace/              links the skills and hooks into a vault; multi-session/ 
 ## Contributions
 
 This repository doesn't take issues or pull requests. To report a security problem, see [SECURITY.md](SECURITY.md).
+
+## Credits
+
+Some search and evidence rules are adapted from the [ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit) by starl3xx (MIT); `guidance/searching.md` says which.
 
 ## License
 

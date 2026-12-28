@@ -1,6 +1,6 @@
 # Testing a Parent Link
 
-How to try to break a parent link before the generations above it are built on it. What each rating means is in `guidance/conventions.md` (Fields); when to attach a parent at all is in `guidance/research.md` (Extending a line). Every example here is invented.
+How to try to break a parent link before the generations above it are built on it. What each rating means is in `guidance/conventions.md` (Fields); when to attach a parent at all is in `guidance/research.md` (Extending a line); how to strengthen a link the person's own records can't prove is in `guidance/weak-links.md`. Every example here is invented.
 
 ## Write the link down
 
@@ -17,11 +17,11 @@ Someone who has only the vault should be able to rebuild the link and judge it. 
 
 1. **Look for a rival.** Search for anyone else who fits: the same name, the same decade, the same places, every spelling. Record how wide the search was, because "no rival found" is worth no more than the index it was run in.
 2. **Read the image.** An index or transcription gives a name; the page gives the neighbors, the witnesses, the crossed-out word and the column heading.
-3. **Get a second reading.** Someone, or a second agent, reads the record without being told the conclusion. Do this for every link that carries many ancestors, and for every rating raised to `confirmed`.
+3. **Get a second reading.** Someone, or a second agent, reads the record without being told the conclusion. Do this for every link that carries many ancestors, and for every rating raised to `confirmed`. When such a link rests on one faint or cursive scan, have the image transcribed cold: a neutral file name, no caption or metadata, and no hint of the name you hope to see. A different AI model, or a person who reads that hand, is better than the same one twice.
 4. **Count each fact once.** Two men living side by side is one fact, whether a tax roll, a census or a deed shows it. Three books drawing on one card file are one witness.
-5. **Do the arithmetic.** Age at each child's birth, for both parents; the marriage before the first child; a death before or after each later record. One census age is weak evidence against a link: check the same person in the censuses either side before inferring a second wife or a second man.
+5. **Do the arithmetic, but never reject on a date alone.** Ages in censuses drift by several years, and a day and month can be swapped. A date that is merely off is a reason to look at the household, the witnesses and the neighbors; a date that makes the match impossible has to come from a record you trust. Check the age at each child's birth, for both parents; the marriage before the first child; a death before or after each later record. One census age is weak evidence against a link: check the same person in the censuses either side before inferring a second wife or a second man.
 6. **Check that she is the mother.** A wife in a later household may be a stepmother. Compare her marriage with the child's birth, and look for a record that says "stepmother" or gives the number of her own children.
-7. **Look at the brothers and sisters.** Their marriages, death records, obituaries and later homes often name the parents that the direct ancestor's records leave out.
+7. **Go sideways.** When the direct ancestor's own records run out, a brother's or sister's may name the parents. That and the other ways round a weak link are in `guidance/weak-links.md`.
 8. **Use the people around them.** The bondsman, godparents, witnesses, executor, and owners of adjoining land were often kin. They point to a family; they do not state a parent.
 
 ## Namesakes
